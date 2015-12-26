@@ -18,7 +18,7 @@ Después de integrar la _pull request_:
 $ git checkout master  # Vamos a la rama master
 $ git fetch upstream  # Se trae los cambios del repositorio original
 $ git merge --ff-only upstream/master  # Nos ponemos al día
-$ git branch -d mis-cambios  # No hace más falta la rama de cambios
+$ git branch --delete mis-cambios  # No hace más falta la rama de cambios
 $ git push origin --delete mis-cambios  # Eliminamos la rama remotamente, ver http://stackoverflow.com/a/2003515/554319
 $ git push origin master  # Actualizamos nuestro fork
 ```
