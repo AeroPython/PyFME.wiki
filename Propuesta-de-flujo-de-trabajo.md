@@ -9,6 +9,8 @@ $ git add remote upstream git@github.com:AeroPython/PyFME.git
 Para añadir cambios:
 
 ```
+$ git checkout --branch mis-cambios  # Crea nueva rama
+$ # Se hacen los cambios
 $ git push origin mis-cambios  # Esto hace push al fork
 ```
 
