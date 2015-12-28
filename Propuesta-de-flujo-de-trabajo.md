@@ -1,4 +1,4 @@
-Evitar `push` al repositorio principal, ya sea a la rama `master` o a otras ramas, y hacer `push` al `fork` particular. Después de hacer fork:
+Evitar `push` al repositorio principal, ya sea a la rama `master` o a otras ramas, y hacer `push` al fork particular. Después de hacer fork:
 
 ```
 $ git clone git@github.com:USUARIO/PyFME.git
