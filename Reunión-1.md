@@ -8,6 +8,7 @@
 
 ## Notas
 
-* Reuniones por videoconferencia y _sprints_
+* Reuniones por videoconferencia y _sprints_ periódicos
 * Todo en un mismo repositorio - ya habrá tiempo para separar
 * Todo el código en inglés, conversaciones ¿en español? de momento
+* Aprender git & GitHub y cómo correr los tests unitarios
