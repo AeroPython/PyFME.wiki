@@ -14,3 +14,7 @@
 * Aprender git & GitHub y cómo correr los tests unitarios
   - Testing http://pytest.org/
   - git http://gitimmersion.com/ https://desktop.github.com/
+
+## Que nadie se desanime
+
+![](http://imgs.xkcd.com/comics/git.png )
