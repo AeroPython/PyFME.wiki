@@ -1,5 +1,7 @@
 ### Orden del día
 
+2015-12-29
+
 1. Presentación del proyecto y puesta en común de los objetivos a largo plazo (¿Qué esperamos del simulador?) y a corto plazo (¿Qué esperamos ser capaces de hacer a dos meses vista, por ejemplo?)
 2. Revisión rápida de lo que se ha hecho hasta ahora y de lo que se está haciendo aunque no esté en el repositorio.
 3. División de tareas. Esto ya se ha empezado a hacer con los issues.
