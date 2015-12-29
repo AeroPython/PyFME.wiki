@@ -20,3 +20,7 @@
 ## Que nadie se desanime
 
 ![](http://imgs.xkcd.com/comics/git.png )
+
+## Las claves del éxito
+
+![](http://i.imgur.com/6L09emn.png)
