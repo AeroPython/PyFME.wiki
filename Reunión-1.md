@@ -7,3 +7,7 @@
 5. Otros... Q&A...
 
 ## Notas
+
+* Reuniones por videoconferencia y _sprints_
+* Todo en un mismo repositorio - ya habrá tiempo para separar
+* Todo el código en inglés, conversaciones ¿en español? de momento
