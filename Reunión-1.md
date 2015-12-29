@@ -20,7 +20,7 @@
   - git http://gitimmersion.com/ https://desktop.github.com/
   - GitHub https://guides.github.com/activities/hello-world/
 
-Próxima reunión: 2016-01-16 @ 11:00 AM
+**Próxima reunión: 2016-01-16 @ 11:00 AM**
 
 ## Que nadie se desanime
 
