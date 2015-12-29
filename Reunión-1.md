@@ -12,3 +12,5 @@
 * Todo en un mismo repositorio - ya habrá tiempo para separar
 * Todo el código en inglés, conversaciones ¿en español? de momento
 * Aprender git & GitHub y cómo correr los tests unitarios
+  - Testing http://pytest.org/
+  - git http://gitimmersion.com/ https://desktop.github.com/
