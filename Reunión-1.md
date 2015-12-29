@@ -1,0 +1,9 @@
+### Orden del día
+
+1. Presentación del proyecto y puesta en común de los objetivos a largo plazo (¿Qué esperamos del simulador?) y a corto plazo (¿Qué esperamos ser capaces de hacer a dos meses vista, por ejemplo?)
+2. Revisión rápida de lo que se ha hecho hasta ahora y de lo que se está haciendo aunque no esté en el repositorio.
+3. División de tareas. Esto ya se ha empezado a hacer con los issues.
+4. Necesidades de formación. (Creo que es urgente un cursillo de git/GitHub y algo de tests unitarios con pytest para que nadie se sature). Me ofrezco a dar los dos (online) una vez que definamos un flujo de trabajo en GitHub (Juanlu y Alberto espero vuestra ayuda aquí) a ser posible, antes de que acaben las Navidades. Si hay otros voluntarios para los cursos, perfecto.
+5. Otros... Q&A...
+
+## Notas
