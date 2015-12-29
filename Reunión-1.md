@@ -8,6 +8,7 @@
 
 ## Notas
 
+* Inspiración: http://es.mathworks.com/products/aeroblks/
 * Reuniones por videoconferencia y _sprints_ periódicos
 * Todo en un mismo repositorio - ya habrá tiempo para separar
 * Incluir la atmósfera estándar de https://github.com/AeroPython/aeropy
