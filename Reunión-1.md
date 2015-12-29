@@ -10,6 +10,7 @@
 
 * Reuniones por videoconferencia y _sprints_ periódicos
 * Todo en un mismo repositorio - ya habrá tiempo para separar
+* Incluir la atmósfera estándar de https://github.com/AeroPython/aeropy
 * Todo el código en inglés, conversaciones ¿en español? de momento
 * Aprender git & GitHub y cómo correr los tests unitarios
   - Testing http://pytest.org/
