@@ -3,7 +3,7 @@ Evitar `push` al repositorio principal, ya sea a la rama `master` o a otras rama
 ```
 $ git clone git@github.com:USUARIO/PyFME.git
 $ cd PyFME/
-$ git add remote upstream git@github.com:AeroPython/PyFME.git
+$ git remote add upstream git@github.com:AeroPython/PyFME.git
 ```
 
 Para añadir cambios:
