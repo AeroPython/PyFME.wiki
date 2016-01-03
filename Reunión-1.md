@@ -17,7 +17,7 @@
 * Todo el código en inglés, conversaciones ¿en español? de momento
 * Aprender git & GitHub y cómo correr los tests unitarios
   - Testing http://pytest.org/
-  - git http://gitimmersion.com/ https://desktop.github.com/
+  - git http://gitimmersion.com/ https://desktop.github.com/  https://www.youtube.com/watch?v=QGKTdL7GG24
   - GitHub https://guides.github.com/activities/hello-world/
 
 **Próxima reunión: 2016-01-16 @ 11:00 AM**
