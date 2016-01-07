@@ -27,3 +27,7 @@ $ git branch --delete mis-cambios  # No hace más falta la rama de cambios
 $ git push origin --delete mis-cambios  # Eliminamos la rama remotamente, ver http://stackoverflow.com/a/2003515/554319
 $ git push origin master  # Actualizamos nuestro fork
 ```
+
+***
+
+### Para ver un ejemplo más detallado: https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo.
