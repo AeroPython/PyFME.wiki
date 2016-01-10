@@ -12,7 +12,6 @@ Para comprobar el cumplimiento del pep8:
 ```bash
 $ cd PyFME
 $ pep8 src/
-$ pep8 src/
 src/pyfme/__init__.py:2:1: W391 blank line at end of file
 src/pyfme/environment/isa.py:34:80: E501 line too long (82 > 79 characters)
 ```
