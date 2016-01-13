@@ -1,4 +1,4 @@
-# Geometric 
+# Geometric data
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
@@ -6,7 +6,7 @@
 | c | Mean aerodynamic Chord| m2 |
 | b | Wing span    |    m2 |
 
-# Mass and Inertial
+# Mass and inertial data
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
@@ -19,6 +19,22 @@
 | I_yz_b | Product of Inertia yz-body-plane| kg * m2 |
 
 # Longitudinal Aerodynamic Coefficients
+
+| Variable      | Description   | Units  |
+| ------------- |:-------------:| -----:|
+| C_L_0 | Lift coefficient evaluated at the initial condition| - |
+| C_L_a |Lift stability derivative with respect to the angle of attack| - |
+| C_L_de | Lift stability derivative with respect to the elevator deflection| - |
+| C_L_dih | Lift stability derivative with respect to the stabilator deflection| - |
+| C_D_0 | Drag coefficient evaluated at the initial condition| - |
+| C_D_a | Drag stability derivative with respect to the angle of attack| - |
+| C_m_0 | Pitching moment coefficient evaluated at the condition| - |
+| C_m_a | Pitching moment stability derivative with respect to the angle of attack| - |
+| C_m_de | Pitching moment stability derivative with respect to the elevator deflection| - |
+| C_m_dih | Pitching moment stability derivative with respect to the stabilator deflection| - |
+
+
+# Lateral Aerodynamic Coefficients
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
