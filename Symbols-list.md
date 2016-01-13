@@ -30,7 +30,7 @@
 | C_D_a | Drag stability derivative with respect to the angle of attack
     | - |
 | C_m_0 | Pitching moment coefficient evaluated at the condition| - |
-| C_m_a | Pitching moment stability derivative with respect to the angleof attack| - |
+| C_m_a | Pitching moment stability derivative with respect to the angle of attack| - |
 | C_m_de | Pitching moment stability derivative with respect to the elevator deflection| - |
 | C_m_dih | Pitching moment stability derivative with respect to the stabilator deflection| - |
 
