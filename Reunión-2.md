@@ -29,5 +29,5 @@ Los **ejes de estabilidad** se fijan en una condición de referencia, y además 
 
 ### Documentación
 
-* Álex va a documentar en la wiki cómo configurar el pep8 en Spyder.
+* Álex va a documentar en la wiki cómo configurar el pep8 en Spyder. https://github.com/AeroPython/PyFME/wiki/Code-quality#configuraci%C3%B3n-spyder
 * Juanlu va a completar la documentación sobre git para describir cómo reintegrar cambios en master a la rama de trabajo.
