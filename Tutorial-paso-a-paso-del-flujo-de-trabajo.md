@@ -64,7 +64,7 @@ Una vez hecho el `commit` con tus cambios puedes sincronizarlo con tu fork en Gi
 $ git push origin nombre-de-mi-rama
 ```
 
-Puedes comprobar que tus cambios se encuentran disponibles en tu copia remota del repositorio yendo a www.github.com/tu-usuario/PyFME. No olvides situarte sobre la rama adecuada, ya quepor defecto se mostrará la rama master.
+Puedes comprobar que tus cambios se encuentran disponibles en tu copia remota del repositorio yendo a www.github.com/tu-usuario/PyFME. No olvides situarte sobre la rama adecuada, ya que por defecto se mostrará la rama master.
 
 ![](https://help.github.com/assets/images/help/branch/branch-selection-dropdown.png)
 
