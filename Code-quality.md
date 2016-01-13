@@ -259,3 +259,18 @@ Global evaluation
 -----------------
 Your code has been rated at 3.55/10
 ```
+
+## Configuración Spyder
+
+1. Ir a Tools > Preferences.
+2. Seleccionar Editor.
+3. En la pestaña Code  Introspection/Analysis marcar: 
+    * Code analysis (pyflakes).
+    * Style analysis (pep8).
+    * Tasks (TDO, FIXME...)
+4. En la pestaña Advanced settings:
+    * Automatically remove trailing spaces when saving files.
+
+Puede ser necesario instalar pyflakes y pep8: `$ conda install pep8 pyflakes`
+
+Tiene muchas más opciones para que os resulte cómodo ¡Os animo a jugar y ponerlo a vuestro gusto!
