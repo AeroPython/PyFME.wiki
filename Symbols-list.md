@@ -51,19 +51,13 @@
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
-| C_Y_b | Side force stability derivative with respect to the  
-        angle of sideslip| - |
-| C_Y_da | Side force stability derivative with respect to the 
-         aileron deflection| - |
-| C_Y_dr | Side force stability derivative with respect to the 
-         rudder deflection| - |
+| C_Y_b | Side force stability derivative with respect to the angle of sideslip| - |
+| C_Y_da | Side force stability derivative with respect to the aileron deflection| - |
+| C_Y_dr | Side force stability derivative with respect to the rudder deflection| - |
 | C_Y_full | C_Y_b * beta + C_Y_da* delta_ail + C_Y_dr * delta_r| - |
-| C_l_b | Rolling moment stability derivative with respect to 
-        angle of sideslip| - |
-| C_l_da | Rolling moment stability derivative with respect to 
-        the aileron deflection| - |
-| C_l_dr | Rolling moment stability derivative with respect to 
-        the rudder deflection| - |
+| C_l_b | Rolling moment stability derivative with respect to angle of sideslip| - |
+| C_l_da | Rolling moment stability derivative with respect to the aileron deflection| - |
+| C_l_dr | Rolling moment stability derivative with respect to the rudder deflection| - |
 | C_l_full | C_l_b * beta + C_l_da* delta_ail + C_l_dr * delta_r| - |
 | C_n_b | Pitching moment coefficient evaluated at the condition| - |
 | C_n_da | Pitching moment stability derivative with respect to the angle of attack| - |
