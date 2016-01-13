@@ -27,8 +27,7 @@
 | C_L_de | Lift stability derivative with respect to the elevator deflection| - |
 | C_L_dih | Lift stability derivative with respect to the stabilator deflection| - |
 | C_D_0 | Drag coefficient evaluated at the initial condition| - |
-| C_D_a | Drag stability derivative with respect to the angle of attack
-    | - |
+| C_D_a | Drag stability derivative with respect to the angle of attack| - |
 | C_m_0 | Pitching moment coefficient evaluated at the condition| - |
 | C_m_a | Pitching moment stability derivative with respect to the angle of attack| - |
 | C_m_de | Pitching moment stability derivative with respect to the elevator deflection| - |
