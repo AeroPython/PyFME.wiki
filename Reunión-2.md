@@ -26,3 +26,7 @@ Queda pendiente añadir módulos de unidades (`astropy.units` por ejemplo) y agr
 Parece conveniente hacer una función para cada tipo de fuerzas: por ejemplo `get_aerodynamic_forces()` en ejes viento, `get_engine_forces()` en ejes cuerpo, etc. Y luego `get_forces()` devuelve todo en ejes cuerpo haciendo las conversiones necesarias.
 
 Los **ejes de estabilidad** se fijan en una condición de referencia, y además coinciden con los ejes viento si no hay $\beta$, de modo que en primera aproximación se pueden tomar como iguales (a falta de escribir las funciones de conversión necesarias).
+
+### Documentación
+
+Álex va a documentar en la wiki cómo configurar el pep8 en Spyder.
