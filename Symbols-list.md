@@ -17,13 +17,12 @@
 | I_xy_b | Product of Inertia xy-body-plane| kg * m2 |
 | I_xz_b | Product of Inertia xz-body-plane| kg * m2 |
 | I_yz_b | Product of Inertia yz-body-plane| kg * m2 |
+| inertia | Moment of inertia tensor| kg * m2 |
 
 # Controls
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
-| alpha | Attack angle | rad |
-| beta | Sideslip | rad |
 | delta_e | Elevator deflection   | rad|
 | ih | Stabilator deflection   | rad|
 | delta_ail | Aileron deflection   | rad|
@@ -69,8 +68,10 @@
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
 | rho | Density | kg/m3 |
-| U | Velocity | m/s |
+| TAS | True Air Speed | m/s |
 | q | Dynamic pressure   | kg/(m*s)|
+| alpha | Attack angle | rad |
+| beta | Sideslip | rad |
 
 
 
