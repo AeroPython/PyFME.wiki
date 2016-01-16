@@ -89,5 +89,13 @@
 | beta | Sideslip | rad |
 
 
+# Kinematics
+
+| Variable      | Description   | Units  |
+| ------------- |:-------------:| -----:|
+| lin_vel | (u, v, w) Absolute velocity of aircraft cog with respect to inertial frame of ref in body axes coordinates| m/s |
+| ang_vel | (p, q, r) Absolute angular velocity of aircraft with respect to inertial frame of ref in body axes coordinates| rad/s |
+
+
 
 
