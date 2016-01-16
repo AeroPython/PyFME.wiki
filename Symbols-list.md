@@ -3,7 +3,7 @@
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
 | Sw | Wing surface | m2 |
-| c | Mean aerodynamic Chord|  |
+| c | Mean aerodynamic Chord| m |
 | b | Wing span    |    m |
 
 # Mass and inertial data
