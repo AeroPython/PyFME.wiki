@@ -10,7 +10,7 @@
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
-| m | Mass | kg |
+| mass | Mass | kg |
 | Ixx_b | Moment of Inertia x-body-axis| kg * m2 |
 | Iyy_b | Moment of Inertia y-body-axis| kg * m2 |
 | Izz_b | Moment of Inertia z-body-axis| kg * m2 |
