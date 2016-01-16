@@ -1,6 +1,10 @@
+## Introducción
+
 [Sphinx](http://sphinx-doc.org/) es una herramienta para crear documentación bonita, navegable y que da gusto usar. El lenguaje en el que normalmente se escribe la documentación para Sphinx es [reStructuredText](http://docutils.sourceforge.net/rst.html), un lenguaje de marcado potente pero menos popular que Markdown y con una curva de aprendizaje más pronunciada.
 
 El servicio [Read the Docs](https://readthedocs.org/) provee alojamiento de documentación hecha con Sphinx de forma gratuita, y será el que usaremos puesto que se puede navegar entre versiones (es por tanto mejor que usar GitHub Pages).
+
+## Primeros pasos
 
 Para crear documentación con Sphinx a partir de un proyecto en blanco es necesario instalar el paquete correspondiente y llamar al comando `sphinx-quickstart`, contestando a algunas preguntas. La mayoría se pueden dejar en blanco, salvo:
 
@@ -94,5 +98,43 @@ where "builder" is one of the supported builders, e.g. html, latex or linkcheck.
 ```
 
 Además, con Sphinx viene también un paquete llamado `sphinx_rtd_theme`, que hace que la documentación coincida con la apariencia de Read the Docs. Para usar este tema hay que cambiar algunas cosas en `conf.py`:
+
+```diff
+diff --git a/docs/source/conf.py b/docs/source/conf.py
+index 80dddd8..67893f7 100644
+--- a/docs/source/conf.py
++++ b/docs/source/conf.py
+@@ -112,7 +112,8 @@ todo_include_todos = False
+ 
+ # The theme to use for HTML and HTML Help pages.  See the documentation for
+ # a list of builtin themes.
+-html_theme = 'alabaster'
++import sphinx_rtd_theme
++html_theme = "sphinx_rtd_theme"
+ 
+ # Theme options are theme-specific and customize the look and feel of a theme
+ # further.  For a list of options available for each theme, see the
+```
+
+Por último, para que funcione la generación automática con Read the Docs hay que añadir un archivo `readthedocs.yml` al directorio raíz con la configuración necesaria. Desde enero de 2016 RTD soporta conda, así que lo usaremos también a través de un archivo `environment.yml` donde estén todas las dependencias:
+
+```bash
+$ cd PyFME
+$ cat readthedocs.yml 
+python:
+   setup_py_install: true
+conda:
+    file: environment.yml
+$ cat environment.yml 
+name: pyfme
+dependencies:
+  - numpy >=1.7
+```
+
+## Creación de la documentación
+
+TODO
+
+## Documentación automática del código
 
 TODO
