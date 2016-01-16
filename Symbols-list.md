@@ -72,6 +72,8 @@
 
 # Force Coefficients in body axes
 
+| Variable      | Description   | Units  |
+| ------------- |:-------------:| -----:|
 | C_x | Force coefficient in x_body axis | - |
 | C_y | Force coefficient in y_body axis | - |
 | C_z | Force coefficient in z_body axis | - |
