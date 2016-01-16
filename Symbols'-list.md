@@ -96,6 +96,12 @@
 | lin_vel | (u, v, w) Absolute velocity of aircraft cog with respect to inertial frame of ref in body axes coordinates| m/s |
 | ang_vel | (p, q, r) Absolute angular velocity of aircraft with respect to inertial frame of ref in body axes coordinates| rad/s |
 
+# Attitude
+
+| Variable      | Description   | Units  |
+| ------------- |:-------------:| -----:|
+| euler_angles | (theta, phi, psi) pitch, roll, yaw | m/s |
+
 
 
 
