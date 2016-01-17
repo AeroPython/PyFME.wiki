@@ -70,11 +70,36 @@ Puedes comprobar que tus cambios se encuentran disponibles en tu copia remota de
 
 ## Creando un pull request.
 
-Lorem ipsum dolor sit amet, cu lorem tollit nominavi pro, eam ad dolorum veritus blandit, oportere democritum vis id. Volumus delicata sententiae pro ad, sit ne molestie constituto. Id nullam melius vix, et cetero necessitatibus per, esse elit iisque pri no. Ea sit interesset liberavisse, qui maiorum argumentum interpretaris in, vis ad quot epicuri persequeris. Cu cum wisi omittam verterem, an omittantur neglegentur nec. Ipsum summo periculis per ea, ne movet repudiare vix, elit nullam intellegebat nec cu.
+Posiblemente esta sea una de las partes mas sencillas. Una vez que tienes tu copia remota actualizada, tienes que ir a la pagina de github.com y en concreto a tu rama, la que quieres "pullear". Luego tan sólo necesitas pulsar el botón verde "New Pull Request" que aparece arriba a la izquierda.
 
+![](https://github-images.s3.amazonaws.com/enterprise/2.0/assets/images/help/pull_requests/pull-request-review-page.png)
 
 ### Comentarios sobre el código.
 
 ## Borrando las ramas viejas y actualizando el fork.
 
-Lorem ipsum dolor sit amet, cu lorem tollit nominavi pro, eam ad dolorum veritus blandit, oportere democritum vis id. Volumus delicata sententiae pro ad, sit ne molestie constituto. Id nullam melius vix, et cetero necessitatibus per, esse elit iisque pri no. Ea sit interesset liberavisse, qui maiorum argumentum interpretaris in, vis ad quot epicuri persequeris. Cu cum wisi omittam verterem, an omittantur neglegentur nec. Ipsum summo periculis per ea, ne movet repudiare vix, elit nullam intellegebat nec cu.
+Una vez que tu pull request ha sido integrado conviene borrar la rama y actualizar el fork. Para ello en la terminal de git:
+Volvemos a la rama master en caso de que no lo estemos:
+```
+$ git checkout master
+```
+Traemos los cambios del repositorio original:
+```
+$ git fetch upstream
+```
+y ponemos al día nuestro master:
+```
+$ git merge --ff-only upstream/master
+```
+Dado que la rama que acabamos de integrar con el pull request ya no es necesaria podemos borrarla:
+```
+$ git branch --delete nombre_de_la_rama
+```
+Además hay que borrar la rama en el remoto (ver http://stackoverflow.com/a/2003515/554319):
+```
+$ git push origin --delete mis-cambios
+```
+Finalmente, actualizamos nuestro fork en el remoto (nuestro fork en el pc está actualizado desde el git merge anterior):
+```
+$ git push origin master
+```
