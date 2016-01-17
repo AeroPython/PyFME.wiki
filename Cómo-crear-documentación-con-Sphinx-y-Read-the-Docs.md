@@ -131,10 +131,24 @@ dependencies:
   - numpy >=1.7
 ```
 
-## Creación de la documentación
+## Creación del contenido
 
-TODO
+El archivo clave es `index.rst`, que es el índice de nuestra documentación. El contenido que coloquemos ahí será el que se vea en la página principal. Lo normal es poner una introducción y un índice. Por defecto, `index.rst` incluye un par de encabezados, un índice vacío, un glosario y otros.
 
-## Documentación automática del código
+Para añadir secciones al índice, simplemente hay que crear nuevos archivos `.rst` y listarlos. En general, hay dos tipos de contenido que uno esperaría encontrar en una documentación:
+
+* **Documentación narrativa**: guías de instalación, manuales de usuario, tutoriales. Predomina el texto sobre el código y están pensadas para ser leídas de principio a fin e instruir a los usuarios.
+* **Referencia**: un listado de las funciones y objetos disponibles con una descripción asociada. No aporta información sobre cómo utilizar el software pero sirve para hacer consultas concretas sobre cómo funciona un determinado elemento.
+
+## Creando la referencia con `autodoc`
+
+El código en sí contiene documentación en forma de de _docstrings_. Para incluir esa información, utilizamos [`sphinx.ext.autodoc`](http://www.sphinx-doc.org/en/stable/ext/autodoc.html), que hemos activado al crear la configuración. Gracias a esta extensión no tenemos que repetir la información en dos sitios distintos.
+
+**Nota**: Otra opción es usar la extensión [`sphinx.ext.autosummary`](
+http://www.sphinx-doc.org/en/stable/ext/autosummary.html), que simplifica todavía más el proceso. Recomendable cuando el número de objetos es muy grande y el enfoque manual es demasiado lento (no es nuestro caso).
+
+Vamos a añadir una sección llamada `api.rst` que contenga un apartado por cada paquete de PyFME y una directiva `automodule` para incluir la documentación de sus módulos y objetos.
+
+**Nota**: Para que esto funcione, PyFME tiene que estar instalado (por ejemplo haciendo `pip install -e PyFME/`).
 
 TODO
