@@ -84,9 +84,9 @@
 | ------------- |:-------------:| -----:|
 | rho | Density | kg/m3 |
 | TAS | True Air Speed | m/s |
-| q | Dynamic pressure   | kg/(m*s)|
+| q | Dynamic pressure   | kg/(m*s2)|
 | alpha | Attack angle | rad |
-| beta | Sideslip | rad |
+| beta | Sideslip angle| rad |
 
 
 # Kinematics
