@@ -73,10 +73,10 @@ Puedes comprobar que tus cambios se encuentran disponibles en tu copia remota de
 Posiblemente esta sea una de las partes mas sencillas. Una vez que tienes tu copia remota actualizada, tienes que ir a la pagina de github.com y en concreto a tu rama, la que quieres "pullear". Luego tan sólo necesitas pulsar el botón verde "New Pull Request" que aparece arriba a la izquierda.
 
 
-![](https://help.github.com/assets/images/help/pull_requests/send-pull-request.png)
+![](https://help.github.com/assets/images/help/pull_requests/pull-request-review-create.png)
 
 Por último se pueden añadir título y comentarios al pull request:
-![](https://github-images.s3.amazonaws.com/enterprise/2.0/assets/images/help/pull_requests/pullrequest-description.png)
+![](https://help.github.com/assets/images/help/pull_requests/send-pull-request.png)
 ### Comentarios sobre el código.
 
 ## Borrando las ramas viejas y actualizando el fork.
