@@ -100,7 +100,7 @@
 
 | Variable      | Description   | Units  |
 | ------------- |:-------------:| -----:|
-| euler_angles | (theta, phi, psi) pitch, roll, yaw | m/s |
+| euler_angles | (theta, phi, psi) pitch, roll, yaw | rad |
 
 
 
