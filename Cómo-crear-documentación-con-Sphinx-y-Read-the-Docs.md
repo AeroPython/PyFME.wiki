@@ -151,4 +151,95 @@ Vamos a añadir una sección llamada `api.rst` que contenga un apartado por cada
 
 **Nota**: Para que esto funcione, PyFME tiene que estar instalado (por ejemplo haciendo `pip install -e PyFME/`).
 
-TODO
+```text
+$ cat docs/source/api.rst 
+API Reference
+=============
+
+`pyfme.environment` package
+---------------------------
+
+.. automodule:: pyfme.environment
+
+.. automodule:: pyfme.environment.isa
+   :members:
+
+`pyfme.models` package
+----------------------
+
+.. automodule:: pyfme.models
+
+.. automodule:: pyfme.models.euler_flat_earth
+   :members:
+
+.. automodule:: pyfme.models.system
+   :members:
+
+`pyfme.utils` package
+---------------------
+
+.. automodule:: pyfme.utils
+
+.. automodule:: pyfme.utils.coordinates
+   :members:
+
+```
+
+Y lo incluimos en el índice:
+
+```text
+$ cat docs/source/index.rst
+[...]
+
+Contents
+--------
+
+.. toctree::
+   :maxdepth: 2
+
+   api
+
+[...]
+```
+
+Generar la documentación
+------------------------
+
+Para generar la documentación en formato HTML utilizamos el Makefile que se creó al principio:
+
+```bash
+$ cd PyFME/docs
+$ make html
+sphinx-build -b html -d build/doctrees   source build/html
+Running Sphinx v1.3.1
+making output directory...
+loading pickled environment... not yet created
+building [mo]: targets for 0 po files that are out of date
+building [html]: targets for 2 source files that are out of date
+updating environment: 2 added, 0 changed, 0 removed
+reading sources... [100%] index                                                 
+looking for now-outdated files... none found
+pickling environment... done
+checking consistency... done
+preparing documents... done
+writing output... [100%] index                                                  
+generating indices... genindex py-modindex
+writing additional pages... search
+copying static files... done
+copying extra files... done
+dumping search index in English (code: en) ... done
+dumping object inventory... done
+build succeeded.
+```
+
+Y si queremos visualizarla podemos lanzar el servidor HTTP de desarrollo que viene con Python:
+
+```bash
+$ cd build/html
+$ python -m http.server &
+[1] 8892
+Serving HTTP on 0.0.0.0 port 8000 ...
+$ 
+```
+
+Y ahora abrimos http://0.0.0.0:8000/ y _voilà_!
