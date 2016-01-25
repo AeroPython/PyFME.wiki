@@ -267,7 +267,7 @@ Your code has been rated at 3.55/10
 3. En la pestaña Code  Introspection/Analysis marcar: 
     * Code analysis (pyflakes).
     * Style analysis (pep8).
-    * Tasks (TDO, FIXME...)
+    * Tasks (TODO, FIXME...)
 4. En la pestaña Advanced settings:
     * Automatically remove trailing spaces when saving files.
 
