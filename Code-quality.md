@@ -1,3 +1,5 @@
+[![Code Issues](https://www.quantifiedcode.com/api/v1/project/dca6a45dde974d0ba36716f7cd001704/badge.svg)](https://www.quantifiedcode.com/app/project/dca6a45dde974d0ba36716f7cd001704)
+
 Instalar las herramientas necesarias:
 
 `$ conda install pep8 pylint`
