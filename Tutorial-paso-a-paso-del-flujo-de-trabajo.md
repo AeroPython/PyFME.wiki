@@ -54,7 +54,7 @@ $ git checkout nombre-de-mi-rama  # nos sitúa en la rama que creamos antes.
 
 ### Algo sobre git: `git status`, `git add`, `git commit`...
 
-Lorem ipsum dolor sit amet, cu lorem tollit nominavi pro, eam ad dolorum veritus blandit, oportere democritum vis id. Volumus delicata sententiae pro ad, sit ne molestie constituto. Id nullam melius vix, et cetero necessitatibus per, esse elit iisque pri no. Ea sit interesset liberavisse, qui maiorum argumentum interpretaris in, vis ad quot epicuri persequeris. Cu cum wisi omittam verterem, an omittantur neglegentur nec. Ipsum summo periculis per ea, ne movet repudiare vix, elit nullam intellegebat nec cu.
+El proceso de comprobación del estado, incorporación de nuevos archivos al control de versiones, selección de cambios para hacer el commit y, finalmente, la realización del commit están muy bien escritos en la lecciones de la cuatro a la diez de http://gitimmersion.com/lab_04.html
 
 ### Subiendo cambios al fork: `git push`.
 
