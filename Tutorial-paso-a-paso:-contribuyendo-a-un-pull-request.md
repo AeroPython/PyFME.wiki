@@ -4,7 +4,7 @@ Según está definido en el flujo de trabajo, **todas las nuevas implementacione
 
 En esta página se describe el proceso a seguir en ambos casos sobre un ejemplo práctico:
 
-> La rama `olrosales:input_generator` se encuentra en proceso de revisión, el pull-request no se ha completado y no se ha integrado todavía en la rama `AeroPython:master`. El objetivo es: primero hacerla accesible desde nuestro ordenador y después realizar una serie de modificaciones y pedir al propietario, en este caso `olrosales` que los integre para que pasen a formar parte del pull request original.
+> La rama `olrosales:input_generator` se encuentra en proceso de revisión, el pull-request no se ha completado y no se ha integrado todavía en la rama `AeroPython:master`. El objetivo es: primero hacerla accesible desde nuestro ordenador y después realizar una serie de modificaciones y pedir al propietario, en este caso `olrosales`, que los integre para que pasen a formar parte del pull request original.
 
 ## Haciendo la rama visible.
 
