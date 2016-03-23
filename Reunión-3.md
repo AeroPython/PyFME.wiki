@@ -29,6 +29,8 @@ Revisión del estado del proyecto tras dos meses de muy baja actividad.
 
 * Se reportan problemas en la pruebas hechas al pasar el avión por psi=0, Juanjo abrirá el nuevo issue y queda encargado de investigarlo.
 
+* Se acuerda añadir una explicación en la wiki sobre como añadir al repositorio personal la rama de otra persona. Esto es útil para probar cosas que están en los pull requests o contribuir a ellos. Encargado Álex.
+
 ### Próximo Milestone.
 
 Se fija un la fecha del milestone pendiente para el día 01/05/2016. 
