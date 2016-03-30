@@ -50,3 +50,20 @@ y desde www.github.com/tu-usuario/PyFME haremos el pull request como está expli
 * Se debe fijar como `base fork` el repositorio del que partiste: en este caso `olrosales/PyFME`
 * como `base`, la rama de ese repositorio: `input_generator`
 * como `head fork` tu repositorio y como `compare`: `input_generator_contribution`
+
+## Aceptando el pull request y actualizando repositorio local.
+
+Una vez el colaborador ha solicitado el pull request y consideras que los cambios están para ser agregados, en la pestaña Pull Request, aceptas y confirmas el merge.
+
+Ahora los cambios están en tu repositorio remoto, pero para poder seguir trabajando debes poner al día tu repositorio local. Para ello:
+
+```
+$ git checkout 'rama_correcta'  ##Nos situamos en la rama concreta en la que estamos trabajando
+$ git checkout --               ##Limpiamos los cambios locales, en el caso de que los haya
+$ git branch -u origin/rama     ##En caso de que la rama local aún no siga a la remota.
+& git fetch                     ##Actualizamos los cambios
+& git merge --ff-only origin/rama ##Bajamos los cambios a nuestro repositorio local
+
+```
+
+
