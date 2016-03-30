@@ -58,11 +58,11 @@ Una vez el colaborador ha solicitado el pull request y consideras que los cambio
 Ahora los cambios están en tu repositorio remoto, pero para poder seguir trabajando debes poner al día tu repositorio local. Para ello:
 
 ```
-$ git checkout 'rama_correcta'  ##Nos situamos en la rama concreta en la que estamos trabajando
-$ git checkout --               ##Limpiamos los cambios locales, en el caso de que los haya
-$ git branch -u origin/rama     ##En caso de que la rama local aún no siga a la remota.
-& git fetch                     ##Actualizamos los cambios
-& git merge --ff-only origin/rama ##Bajamos los cambios a nuestro repositorio local
+$ git checkout 'rama_correcta'  # Nos situamos en la rama concreta en la que estamos trabajando
+$ git checkout --               # Limpiamos los cambios locales, en el caso de que los haya
+$ git branch -u origin/rama     # En caso de que la rama local aún no siga a la remota.
+& git fetch                     # Actualizamos los cambios
+& git merge --ff-only origin/rama # Bajamos los cambios a nuestro repositorio local
 
 ```
 
