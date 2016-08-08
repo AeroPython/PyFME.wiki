@@ -5,6 +5,7 @@
 The main idea behind a Flight Dynamics Engine is to model the physics involved in aircraft's flight. Models for the aircraft, atmosphere, dynamics, aerodynamics... implemented here allow us to calculate the aircraft response to the pilot's inputs.
 
 ### Don't hesitate to contact us if you want to participate! :metal: 
+[http://telegram.me/AeroPython](http://telegram.me/AeroPython)
 
 # This wiki conatins:
 
