@@ -18,6 +18,8 @@
 * _Opcional: regleta o alargador_
 * _Opcional: Copia local de PyFME_ (Si quieres empezar con git y no sabes, nosotros te ayudamos)
 
+**Para más información, únete a nuestro grupo de Telegram en http://telegram.me/AeroPython**
+
 El plan sería aprovechar este sprint como toma de contacto y planificar uno o dos más antes del 15 de septiembre. Temas pendientes:
 
 * Generador de inputs [PR 56](https://github.com/AeroPython/PyFME/pull/56)
