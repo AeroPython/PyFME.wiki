@@ -7,4 +7,4 @@
 * Completar diagramas de ejecución del simulador
 * Visualización de simulación de ejemplo
 
-_Idealmente este sería el penúltimo sprint antes de liberar PyFME 0.1_ y se plantearía otro para principios de septiembre, aunque hay margen para hacer uno más.
+_Idealmente este sería el penúltimo sprint antes de liberar PyFME 0.1_ y se plantearía otro para completar la versión  a principios de septiembre, aunque hay margen para hacer uno más.
