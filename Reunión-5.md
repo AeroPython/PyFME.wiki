@@ -8,7 +8,7 @@
 * Revisión del trimmer ([#62](https://github.com/AeroPython/PyFME/issues/62))
 * ¿Visualización de simulación de ejemplo ([#58](https://github.com/AeroPython/PyFME/issues/58))?
 
-**Lugar**: TBD
+**Lugar**: Le Cocó, 19:30 https://goo.gl/maps/g9VAAf9ARaT2
 
 El plan sería aprovechar este sprint como toma de contacto y planificar uno o dos más antes del 15 de septiembre. Temas pendientes:
 
