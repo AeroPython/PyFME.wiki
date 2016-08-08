@@ -8,4 +8,11 @@
 * Revisión del trimmer ([#62](https://github.com/AeroPython/PyFME/issues/62))
 * Visualización de simulación de ejemplo ([#58](https://github.com/AeroPython/PyFME/issues/58))
 
-_Idealmente este sería el penúltimo sprint antes de liberar PyFME 0.1_ y se plantearía otro para completar la versión  a principios de septiembre, aunque hay margen para hacer uno más.
+**Lugar**: TBD
+
+El plan sería aprovechar este sprint como toma de contacto y planificar uno o dos más antes del 15 de septiembre. Temas pendientes:
+
+* Generador de inputs [PR 56](https://github.com/AeroPython/PyFME/pull/56)
+* Logo [#10](https://github.com/AeroPython/PyFME/issues/10)
+* Liberar PyFME v0.1
+* Propuesta PyData Cologne
