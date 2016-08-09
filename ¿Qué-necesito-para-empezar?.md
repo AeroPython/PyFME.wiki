@@ -12,7 +12,7 @@ En este paso tenemos varias formas de hacerlo.
 ## Paso 2.1 
 
 # Paso 3
-Dentro del paquete Anaconda tienes herramientas que te pueden servir como entorno de desarrollo (IDE) para este proyecto (Spyder, notebooks de Jupyter,etc). Sin embargo, recomendamos el uso del programa Pycharm que también tiene apoyo logístico de Continuum como veras en los siguientes pasos para instalarlo: 
+Dentro del paquete Anaconda tienes herramientas que te pueden servir como entorno de desarrollo (IDE) para este proyecto (Spyder, notebooks de Jupyter,etc). Sin embargo, recomendamos el uso del programa Pycharm que también tiene apoyo logístico de Continuum como verás en los siguientes pasos para instalarlo: 
 
 ## Paso 3.1
 Descarga de la versión Community de Pycharm. 
