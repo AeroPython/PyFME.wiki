@@ -7,7 +7,7 @@ The main idea behind a Flight Dynamics Engine is to model the physics involved i
 ### Don't hesitate to contact us if you want to participate! :metal: 
 [http://telegram.me/AeroPython](http://telegram.me/AeroPython)
 
-# This wiki conatins:
+# This wiki contains:
 
 :rocket: What do I need to start collaborating? [[ES](https://github.com/AeroPython/PyFME/wiki/%C2%BFQu%C3%A9-necesito-para-empezar%3F)]
 
