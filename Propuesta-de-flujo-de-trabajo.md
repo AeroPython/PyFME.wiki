@@ -4,9 +4,9 @@ Primero, **hacer fork** del [repositorio](https://github.com/AeroPython/PyFME) (
 
 Luego, en la terminal:
 ```
-$ git clone git@github.com:USUARIO/PyFME.git
+$ git clone https://github.com/USUARIO/PyFME.git
 $ cd PyFME/
-$ git remote add upstream git@github.com:AeroPython/PyFME.git
+$ git remote add upstream https://github.com/AeroPython/PyFME.git
 $ # Si el anterior da problemas:
 $ git remote remove upstream
 $ git remote add upstream https://github.com/AeroPython/PyFME.git  # URL alternativa
