@@ -38,7 +38,7 @@ The code was recently refactored, in order to apply OOP principles. It might (or
 * work with Flight Gear (RTS, joystick) :joystick:
 * modelization of actuators (surface controls) and throttle response
 * modelization of different types of engine and fuel consumption
-* simulattion of variable geometry, maybe integrating a CFD approach like VLM to calculate the changing aerodynamics behaviour
+* simulattion of variable geometry, maybe with a CFD approach like VLM to calculate the changing aerodynamics behaviour
 * supersonic and hypersonic flight :rocket:
 * autopilot and SAS (Stability Augmentation Systems, like yaw damping)
 
