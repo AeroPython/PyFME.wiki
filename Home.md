@@ -28,6 +28,7 @@ It is our intention to have updated tests for all the models and methods, keepin
 
 ### Don't hesitate to contact us if you want to participate! :metal: 
 [http://telegram.me/AeroPython](http://telegram.me/AeroPython)
+
 [https://groups.io/g/aeropython](https://groups.io/g/aeropython) :email: 
 
 # This wiki contains:
