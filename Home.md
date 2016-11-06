@@ -13,8 +13,8 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
  4. an [environment class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/environment.py), which amalgamates the previous ones.
 * [models](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/models), which contains:
  1. a [constants](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/constants.py) file
- 2. the **Flight Dynamics equations** ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft define as functions
- 3. the [systems](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/systems.py) file, with classes and methods that integrates the above equations and computes the state vector
+ 2. the **Flight Dynamics equations** ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft defined as functions
+ 3. the [systems](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/systems.py) file, with classes and methods that integrate the above equations and computes the state vector
 * [utils](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/utils), which contains the following tools:
  1. [altimetry](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/altimetry.py) functions
  2. [anemometry](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/anemometry.py) functions
