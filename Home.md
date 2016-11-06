@@ -29,16 +29,16 @@ The code was recently refactored, in order to apply OOP principles. It might (or
 ### What PyFME does:
 * aerodynamics characterization of a fixed-wing aircraft
 * simulation of the environment (wind, temperature, density, etc.)
-* integration of the Euler equations
 * simulation of the pilot's input as steps, ramps or doublet
+* integration of the Euler equations of motion (flight!)
 * visualization of the output data
 
 ### What we want PyFME to do:
 * quaternions
 * work with Flight Gear (RTS, joystick) :joystick:
-* modelise actuators (surface controls) and throttle response
-* modelise different types of engine and fuel consumption
-* simulate variable geometry, maybe integrating a CFD approach like VLM to calculate the changing aerodynamics behaviour
+* modelization of actuators (surface controls) and throttle response
+* modelization of different types of engine and fuel consumption
+* simulattion of variable geometry, maybe integrating a CFD approach like VLM to calculate the changing aerodynamics behaviour
 * supersonic and hypersonic flight :rocket:
 * autopilot and SAS (Stability Augmentation Systems, like yaw damping)
 
