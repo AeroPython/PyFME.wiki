@@ -24,7 +24,7 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
 
 * and **last but not least**, the proper [simulation defined as a class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/simulator.py) that represent the :heart: heart :heart: of PyFME 
 
-The code was recently refactored, in order to apply OOP principles. It might (or should!) change in the near future, and it is our intention to keep up with the progress and have updated tests for all models and methods.
+The code was recently refactored in order to apply OOP principles. It might (or should!) change in the near future, and it is our intention to keep up with the progress and have updated tests for all models and methods.
 
 ## What PyFME does:
 * aerodynamics characterization of a fixed-wing aircraft
