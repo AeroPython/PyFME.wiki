@@ -26,23 +26,26 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
 
 The code was recently refactored, in order to apply OOP principles. It might (or should!) change in the near future, and it is our intention to keep up with the progress and have updated tests for all models and methods.
 
-### What PyFME does:
+## What PyFME does:
 * aerodynamics characterization of a fixed-wing aircraft
 * simulation of the environment (wind, temperature, density, etc.)
 * simulation of the pilot's input as steps, ramps or doublet
 * integration of the Euler equations of motion (flight!)
 * visualization of the output data
 
-### What we want PyFME to do:
+## What we want PyFME to do:
+### Near future
 * quaternions
 * work with Flight Gear (RTS, joystick) :joystick:
 * modelization of actuators (surface controls) and throttle response
 * modelization of different types of engine and fuel consumption
-* simulattion of variable geometry, maybe with a CFD approach like VLM to calculate the changing aerodynamics behaviour
+
+### Long term
+* simulation of variable geometry, maybe with a CFD approach like VLM to calculate the changing aerodynamics behaviour
 * supersonic and hypersonic flight :rocket:
 * autopilot and SAS (Stability Augmentation Systems, like yaw damping)
 
-### Don't hesitate to contact us if you want to participate! :metal: 
+## Don't hesitate to contact us if you want to participate! :metal: 
 [http://telegram.me/AeroPython](http://telegram.me/AeroPython)
 
 [https://groups.io/g/aeropython](https://groups.io/g/aeropython) :email: 
