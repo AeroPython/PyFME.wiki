@@ -4,8 +4,8 @@
 
 The purpose behind PyFME is to build a library that simulates the motion of an aircraft in the air, and to do so, the modeling of all the physics involved in flying is carried out. The following folders can be found in the [source code folder](https://github.com/AeroPython/PyFME/tree/master/src/pyfme):
 * [aircraft](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/aircrafts) (fixed-wing). An [aircraft class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/aircraft.py) has been defined and the current workbench is the [Cessna 172](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/cessna_172.py), while the previous Cessna 310 model is deprecated. As of the v0.1, the aircraft class includes:
-   1. an **aerodynamic** model obtained with DATCOM, AVL and old school Roskam procedures 
-   2. a **propulsion** model calculated with JavaProp
+ 1. an **aerodynamic** model obtained with DATCOM, AVL and old school Roskam procedures 
+ 2. a **propulsion** model calculated with JavaProp
 * [environment](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/environment), where the following models can be found:
  1. an [atmosphere class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/atmosphere.py) implemented for the ISA1976
  2. a [gravity class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/gravity.py) with a few models (the simplest one is been currently used)
