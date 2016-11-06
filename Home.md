@@ -2,7 +2,29 @@
 
 **PyFME** :rocket: :airplane: stands for **Py**thon **F**light **M**echanics **E**ngine. 
 
-The main idea behind a Flight Dynamics Engine is to model the physics involved in aircraft's flight. Models for the aircraft, atmosphere, dynamics, aerodynamics... implemented here allow us to calculate the aircraft response to the pilot's inputs.
+The purpose behind PyFME is to build a library that simulate the motion of an aircraft in the air, and to do so, the modeling of all the physics involved in flying is carried out. The following folders can be found in the [source code folder](https://github.com/AeroPython/PyFME/tree/master/src/pyfme):
+* [aircraft](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/aircrafts) (fixed-wing). An [aircraft class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/aircraft.py) has been defined and the current workbench is the [Cessna 172](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/cessna_172.py), while the previous Cessna 310 model is deprecated. As of the v0.1, the aircraft class includes:
+ 1. Aerodynamic model obtained mainly with DATCOM 
+ 2. Propulsion model calculater with JavaProp
+* [environment](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/environment), where the following models can be found:
+ 1. an [atmosphere class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/atmosphere.py) implemented for the ISA1976
+ 2. a [gravity class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/gravity.py) with a few models (the simplest one is been currently used)
+ 3. a [wind class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/wind.py) to add a constant effect or simulate gusts (not used yet).
+ 4. an [environment class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/environment.py), which amalgamates the previous ones.
+* [models](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/models), which contains:
+ 1. a [constants](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/constants.py) file
+ 2. the Flight Dynamics equations ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft
+ 3. the [systems](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/systems.py) file, with classes and methods that integrates the above equations and computes the state vector
+* [utils](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/utils), which contains the following tools:
+ 1. [altimetry](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/altimetry.py) functions
+ 2. [anemometry](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/anemometry.py) functions
+ 3. [coordinates](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/coordinates.py) functions to change coordinates between different systems of reference
+ 4. [input_generator](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/input_generator.py) functions that simulate the input from a pilot's joystick
+ 5. [trimmer](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/trimmer.py), which helps to adequate the aircraft initial conditions to the desire attitude and flight pattern
+
+* and **last but not least**, the proper [simulation defined as a class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/simulator.py) that represent the heart of PyFME.
+
+It is our intention to have updated tests for all the models and methods, keeping up with the progress of the code.
 
 ### Don't hesitate to contact us if you want to participate! :metal: 
 [http://telegram.me/AeroPython](http://telegram.me/AeroPython)
