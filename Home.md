@@ -22,7 +22,7 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
  4. [input_generator](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/input_generator.py) functions that simulate the input from a pilot's joystick
  5. [trimmer](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/trimmer.py), which helps to adequate the aircraft initial conditions to the desire attitude and flight pattern
 
-* and **last but not least**, the proper [simulation defined as a class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/simulator.py) that represent the :heart: heart :heart: of PyFME 
+* and **last but not least**, the proper [simulation defined as a class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/simulator.py) that represent the heart of PyFME :heart:
 
 The code was recently refactored in order to apply OOP principles. It might (or should!) change in the near future, and it is our intention to keep up with the progress and have updated tests for all models and methods.
 
