@@ -4,8 +4,8 @@
 
 The purpose behind PyFME is to build a library that simulates the motion of an aircraft in the air, and to do so, the modeling of all the physics involved in flying is carried out. The following folders can be found in the [source code folder](https://github.com/AeroPython/PyFME/tree/master/src/pyfme):
 * [aircraft](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/aircrafts) (fixed-wing). An [aircraft class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/aircraft.py) has been defined and the current workbench is the [Cessna 172](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/cessna_172.py), while the previous Cessna 310 model is deprecated. As of the v0.1, the aircraft class includes:
- 1. Aerodynamic model obtained mainly with DATCOM 
- 2. Propulsion model calculater with JavaProp
+ 1. an **aerodynamic** model obtained mainly with DATCOM 
+ 2. a **propulsion model** calculater with JavaProp
 * [environment](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/environment), where the following models can be found:
  1. an [atmosphere class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/atmosphere.py) implemented for the ISA1976
  2. a [gravity class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/gravity.py) with a few models (the simplest one is been currently used)
@@ -13,7 +13,7 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
  4. an [environment class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/environment.py), which amalgamates the previous ones.
 * [models](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/models), which contains:
  1. a [constants](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/constants.py) file
- 2. the Flight Dynamics equations ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft define as functions
+ 2. the **Flight Dynamics equations** ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft define as functions
  3. the [systems](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/systems.py) file, with classes and methods that integrates the above equations and computes the state vector
 * [utils](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/utils), which contains the following tools:
  1. [altimetry](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/utils/altimetry.py) functions
