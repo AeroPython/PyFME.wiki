@@ -2,7 +2,7 @@
 
 **PyFME** :rocket: :airplane: stands for **Py**thon **F**light **M**echanics **E**ngine. 
 
-The purpose behind PyFME is to build a library that simulate the motion of an aircraft in the air, and to do so, the modeling of all the physics involved in flying is carried out. The following folders can be found in the [source code folder](https://github.com/AeroPython/PyFME/tree/master/src/pyfme):
+The purpose behind PyFME is to build a library that simulates the motion of an aircraft in the air, and to do so, the modeling of all the physics involved in flying is carried out. The following folders can be found in the [source code folder](https://github.com/AeroPython/PyFME/tree/master/src/pyfme):
 * [aircraft](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/aircrafts) (fixed-wing). An [aircraft class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/aircraft.py) has been defined and the current workbench is the [Cessna 172](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/aircrafts/cessna_172.py), while the previous Cessna 310 model is deprecated. As of the v0.1, the aircraft class includes:
  1. Aerodynamic model obtained mainly with DATCOM 
  2. Propulsion model calculater with JavaProp
