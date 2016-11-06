@@ -9,8 +9,8 @@ The purpose behind PyFME is to build a library that simulates the motion of an a
 * [environment](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/environment), where the following models can be found:
  1. an [atmosphere class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/atmosphere.py) implemented for the ISA1976
  2. a [gravity class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/gravity.py) with a few models (the simplest one is been currently used)
- 3. a [wind class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/wind.py) to add a constant effect or simulate gusts (not used yet).
- 4. an [environment class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/environment.py), which amalgamates the previous ones.
+ 3. a [wind class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/wind.py) to add a constant effect or simulate gusts (not used yet)
+ 4. an [environment class](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/environment/environment.py), which amalgamates the previous ones
 * [models](https://github.com/AeroPython/PyFME/tree/master/src/pyfme/models), which contains:
  1. a [constants](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/constants.py) file
  2. the **Flight Dynamics equations** ([Euler](https://github.com/AeroPython/PyFME/blob/master/src/pyfme/models/euler_flat_earth.py)) that govern the motion of the aircraft defined as functions
