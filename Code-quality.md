@@ -1,15 +1,15 @@
 [![Code Issues](https://www.quantifiedcode.com/api/v1/project/dca6a45dde974d0ba36716f7cd001704/badge.svg)](https://www.quantifiedcode.com/app/project/dca6a45dde974d0ba36716f7cd001704)
 
-Instalar las herramientas necesarias:
+Installing the necessary tools:
 
 `$ conda install pep8 pylint`
 
-* [pep8](https://pypi.python.org/pypi/pep8) es una herramienta que comprueba automáticamente si el código cumple con el [PEP 8](https://www.python.org/dev/peps/pep-0008/)
-* [Pylint](http://www.pylint.org/) hace comprobaciones más complejas como estructuras poco "pythonicas" o posibles refactorizaciones.
+* [pep8](https://pypi.python.org/pypi/pep8) tool which checks automatically whether the code follows the [PEP 8](https://www.python.org/dev/peps/pep-0008/)
+* [Pylint](http://www.pylint.org/) more elaborated verifications as non-pythonic structures or feasible refactorizations.
 
-Lo ideal sería que **el código cumpliera el PEP 8 lo más fielmente posible**.
+Ideally we would like that **the code fulfils the PEP 8 as faithful as possible**.
 
-Para comprobar el cumplimiento del pep8:
+Checking that the code follows pep8:
 
 ```bash
 $ cd PyFME
@@ -18,7 +18,7 @@ src/pyfme/__init__.py:2:1: W391 blank line at end of file
 src/pyfme/environment/isa.py:34:80: E501 line too long (82 > 79 characters)
 ```
 
-Para pasar Pylint (*nota: [falla en Python 3.5](https://bitbucket.org/logilab/pylint/issues/660/python35-problem-importing-module)*):
+In order to use Pylint (*NOTE: [It is not working on Python 3.5](https://bitbucket.org/logilab/pylint/issues/660/python35-problem-importing-module)*):
 
 ```bash
 $ pylint pyfme
@@ -262,17 +262,17 @@ Global evaluation
 Your code has been rated at 3.55/10
 ```
 
-## Configuración Spyder
+## Spyder Settings
 
-1. Ir a Tools > Preferences.
-2. Seleccionar Editor.
-3. En la pestaña Code  Introspection/Analysis marcar: 
+1. Go to Tools > Preferences.
+2. Select Editor.
+3. In the tab Code  Introspection/Analysis choose: 
     * Code analysis (pyflakes).
     * Style analysis (pep8).
     * Tasks (TODO, FIXME...)
-4. En la pestaña Advanced settings:
+4. In the tab Advanced settings:
     * Automatically remove trailing spaces when saving files.
 
-Puede ser necesario instalar pyflakes y pep8: `$ conda install pep8 pyflakes`
+It may be necessary to install pyflakes and pep8: `$ conda install pep8 pyflakes`
 
-Tiene muchas más opciones para que os resulte cómodo ¡Os animo a jugar y ponerlo a vuestro gusto!
+There are several settings which might help you to feel comfortable using Spyder. Play around and customise it!
