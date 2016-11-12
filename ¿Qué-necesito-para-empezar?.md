@@ -25,6 +25,6 @@ Explicado en [Fork del repositorio y clone del repositorio](https://github.com/A
 Dentro del paquete Anaconda tienes herramientas que te pueden servir como entorno de desarrollo (IDE) para este proyecto (Spyder, notebooks de Jupyter,etc). Sin embargo, recomendamos el uso del programa Pycharm que también tiene apoyo logístico de Continuum como verás en los siguientes pasos para instalarlo: 
 
 ## Paso 4.1
-Descarga la versión Community de Pycharm y sigue los pasos para su instalación. 
+Descarga la versión Community de PyCharm y sigue los pasos para su instalación. 
 
 https://www.jetbrains.com/pycharm/download/#section=windows 
