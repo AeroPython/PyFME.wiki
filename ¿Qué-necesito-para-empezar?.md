@@ -23,8 +23,21 @@ https://www.jetbrains.com/pycharm/download/#section=windows
 
 # Paso 4. Descarga del repositorio
 
-En este paso tenemos varias formas de hacerlo. 
+En este paso tenemos varias formas de hacerlo:
 
-## Paso 4.1. A través de interfaz gráfica que proporciona GitHub
+## Paso 4.1.a. A través de PyCharm
+
+Si te has decidido por bajarte PyCharm puedes descargarte el repositorio directamente a través de su interfaz gráfica.
+
+### Paso 4.1.a.1
+Creamos una copia en remoto del repositorio (alojado en www.github.com) pulsando en la pestaña fork en [página principal del repositorio](https://github.com/AeroPython/PyFME)
+
+### Paso 4.1.a.2
+Entramos en PyCharm. Al entrar nos aparece un menu con distintas opciones. Pulsamos en "Check Out from Version Control". Nos aparecen una lista con los distintos softwares de control de versiones que soporta PyCharm. Elegimos Git.
+Una vez hecho esto, tendremos que indicarle en la pestaña "Git Repository URL" la ubicación de nuestra copia remota.
+Ejemplo: Si el nombre de nuestro usuario en Github es Raul y hemos hecho el fork (Paso 4.1.a.1) en nuestra carpeta principal en GitHub (para este ejemplo: https://github.com/Raul) la ubicación de nuestra copia remota será https://github.com/Raul/PyFME.
+Hecho esto pulsamos la pestaña Clone.
+
+## Paso 4.1.b. A través de interfaz gráfica que proporciona GitHub
 
 Explicado en [Fork del repositorio y clone del repositorio](https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo). Siguiendo estos pasos crearas una copia del repositorio de PyFME en tu cuenta de GitHub y tambien crearás una copia local en tu propio ordenador.
