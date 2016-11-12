@@ -9,7 +9,9 @@ Siguiendo los pasos que verás en su pagina web ( https://www.continuum.io/downl
 
 En este paso tenemos varias formas de hacerlo. 
 
-## Paso 2.1 
+## Paso 2.1 A través de interfaz gráfica que proporciona GitHub
+
+Explicado en [Hacer fork y copia local](https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo)
 
 # Paso 3
 Dentro del paquete Anaconda tienes herramientas que te pueden servir como entorno de desarrollo (IDE) para este proyecto (Spyder, notebooks de Jupyter,etc). Sin embargo, recomendamos el uso del programa Pycharm que también tiene apoyo logístico de Continuum como verás en los siguientes pasos para instalarlo: 
