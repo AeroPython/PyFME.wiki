@@ -5,9 +5,13 @@ Siguiendo los pasos que verás en su pagina web ( https://www.continuum.io/downl
 
 # Paso 2. Descarga e instalación del software Git
 
-## Paso 2.1. Descarga de Git
+## Paso 2.1. Descarga e instalación de Git
 
-Yendo directamente a la página de descargas de Git [Descarga de Git](https://git-scm.com/downloads)
+Yendo directamente a la página de descargas de Git: [Descarga de Git](https://git-scm.com/downloads) elegiremos la descarga de Git dependiendo del sistema operativo de nuestro ordenador.
+
+## Paso 2.1. Crear cuenta en Git
+
+Una vez instalado, abrimos el programa Git Bash que deberia estar encontrarse donde se bajo Git (para usuarios de Windows debería estar en el menu inicio tambien)
 
 # Paso 3. Descarga del repositorio
 
