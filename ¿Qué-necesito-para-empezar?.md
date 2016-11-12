@@ -9,7 +9,7 @@ Siguiendo los pasos que verás en su pagina web ( https://www.continuum.io/downl
 
 En este paso tenemos varias formas de hacerlo. 
 
-## Paso 2.1 A través de interfaz gráfica que proporciona GitHub
+## Paso 2.1. A través de interfaz gráfica que proporciona GitHub
 
 Explicado en [Hacer fork y copia local](https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo)
 
