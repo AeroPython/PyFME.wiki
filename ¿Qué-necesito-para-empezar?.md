@@ -15,7 +15,7 @@ En este paso tenemos varias formas de hacerlo.
 
 ## Paso 3.1. A través de interfaz gráfica que proporciona GitHub
 
-Explicado en [Hacer fork y copia local](https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo). Siguiendo estos pasos crearas una copia del repositorio de PyFME en tu cuenta de GitHub y tambien crearás una copia local en tu propio ordenador.
+Explicado en [Fork del repositorio y clone del repositorio.](https://github.com/AeroPython/PyFME/wiki/Tutorial-paso-a-paso-del-flujo-de-trabajo). Siguiendo estos pasos crearas una copia del repositorio de PyFME en tu cuenta de GitHub y tambien crearás una copia local en tu propio ordenador.
 
 # Paso 4
 Dentro del paquete Anaconda tienes herramientas que te pueden servir como entorno de desarrollo (IDE) para este proyecto (Spyder, notebooks de Jupyter,etc). Sin embargo, recomendamos el uso del programa Pycharm que también tiene apoyo logístico de Continuum como verás en los siguientes pasos para instalarlo: 
