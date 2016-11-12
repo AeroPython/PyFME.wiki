@@ -7,7 +7,7 @@ Siguiendo los pasos que verás en su pagina web ( https://www.continuum.io/downl
 
 ## Paso 2.1. Descarga de Git
 
-
+Yendo directamente a la página de descargas de Git [Descarga de Git](https://git-scm.com/downloads)
 
 # Paso 3. Descarga del repositorio
 
