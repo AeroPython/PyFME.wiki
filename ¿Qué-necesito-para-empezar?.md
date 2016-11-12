@@ -30,7 +30,7 @@ En este paso tenemos varias formas de hacerlo:
 Si te has decidido por bajarte PyCharm puedes descargarte el repositorio directamente a través de su interfaz gráfica.
 
 ### Paso 4.1.a.1
-Creamos una copia en remoto del repositorio (alojado en www.github.com) pulsando en la pestaña fork en [página principal del repositorio](https://github.com/AeroPython/PyFME)
+Creamos una copia en remoto del repositorio (alojado en www.github.com) pulsando en la pestaña fork en la [página principal del repositorio de PyFME](https://github.com/AeroPython/PyFME)
 
 ### Paso 4.1.a.2
 Entramos en PyCharm. Al entrar nos aparece un menu con distintas opciones. Pulsamos en "Check Out from Version Control". Nos aparecen una lista con los distintos softwares de control de versiones que soporta PyCharm. Elegimos Git.
