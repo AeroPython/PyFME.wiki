@@ -7,9 +7,6 @@ Then, in your terminal :computer::
 $ git clone https://github.com/User_Name/PyFME.git
 $ cd PyFME/
 $ git remote add upstream https://github.com/AeroPython/PyFME.git
-$ # if the above doesn't works:
-$ git remote remove upstream
-$ git remote add upstream https://github.com/AeroPython/PyFME.git  # alternative URL
 ```
 
 To add changes:
