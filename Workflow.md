@@ -13,7 +13,7 @@ To add changes:
 
 ```
 $ git checkout -b my-changes  # Create a new working branch (local) to play around and test
-$ # Then changes are made
+# Then changes are made
 $ git push origin my-changes  # This "pushes" the changes to your own fork (aka Github)
 ```
 
