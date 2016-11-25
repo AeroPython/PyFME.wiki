@@ -54,7 +54,7 @@ The code was recently refactored in order to apply OOP principles. It might (or 
 
 :rocket: What do I need to start collaborating? [[ES](https://github.com/AeroPython/PyFME/wiki/%C2%BFQu%C3%A9-necesito-para-empezar%3F)]
 
-:octocat: Information about our [workflow](https://github.com/AeroPython/PyFME/wiki/Propuesta-de-flujo-de-trabajo).
+:octocat: Information about our [workflow](https://github.com/AeroPython/PyFME/wiki/Workflow).
 
 :memo: Some coding rules and conventions such us [pep8](https://github.com/AeroPython/PyFME/wiki/Code-quality), and our [list of symbols](https://github.com/AeroPython/PyFME/wiki/Symbols-list).
 
